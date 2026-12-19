@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> رزرو جا </title>
+    <link rel="stylesheet" href="style_websit3.css">
+</head>
+<body>
+    <div id="img-logo">
+        <img width="200px" height="200px" src="./img/logo.png" alt="logo">
+    </div>
+
+        <form target="_blank">
+
+    <div id="box-1">
+        
+            <div>
+                <label for="name"> نام بیمار تان را وارد کنید :</label><br>
+                <input required id="name" type="text" oninvalid="this.setCustomValidity('لطفاً نام بیمار خود را وارد کنید !')" oninput="this.setCustomValidity('')">
+            </div>
+            <div>
+                <label for="fname"> نام پدر را وارد کنید :</label><br>
+                <input required id="fname" type="text" oninvalid="this.setCustomValidity('لطفاً نام پدر را وارد کنید !')" oninput="this.setCustomValidity('')">
+            </div>
+            <div>
+                <label for="lname"> نام خانواده گی را وارد کنید :</label><br>
+                <input required id="lname" type="text" oninvalid="this.setCustomValidity('لطفاً نام خانواده گی را وارد کنید !')" oninput="this.setCustomValidity('')">
+            </div>
+            <div>
+                <label for="age"> سن بیمار را وارد کنید :</label>
+                <input required id="age" type="number" oninvalid="this.setCustomValidity('لطفاً بیمار مریض خود را وارد کنید !')" oninput="this.setCustomValidity('')">
+            </div>
+            <div id="img">
+                <label for="img"> تصویر مربوط به وضعیت صحی بیمار را بارگذاری کنید :</label><br>
+                <input required id="img" type="file" oninvalid="this.setCustomValidity('لطفاً عکس از بیمار خود را وارد کنید !')" oninput="this.setCustomValidity('')">
+            </div>
+            <div id="select">
+                <label for="marez"> نوع مریضی بیمار خود را وارد کنید :</label>
+                    <select required name="" id="marez" oninvalid="this.setCustomValidity('لطفا نوع مریضی بیمار خود را وارد کنید  !')" oninput="this.setCustomValidity('')">
+                        <option value=""> لطفا انتخاب کنید </option>
+                        <option value="1"> بیماری عروق کرونر قلب </option>
+                        <option value="2"> ریتمی (اختلال ضربان قلب) </option>
+                        <option value="3"> بیماری دریچه‌های قلب </option>
+                        <option value="4">  سوراخ بین حفره‌های قلب </option>
+                        <option value="5"> فشار خون بالا </option>
+                        <option value="6"> التهاب عضله قلب </option>
+                        <option value="7"> بیماری مادرزادی قلب</option>
+                        <option value="8"> اختلالات عملکرد قلب </option>
+                        <option value="9"> تنگی دریچه آئورت </option>
+                    </select>
+            </div>
+
+            <div id="textarea">
+                <label> یک توضیح در باره وضعیت بیمار خود بنویسید / دلخواه !</label><br>
+                <textarea name="" id="" cols="" rows=""></textarea>
+            </div>
+
+            <div>
+                <label for="number"> شماره تماس خود را وارد کنید :</label>
+                <input required id="number" type="number" oninvalid="this.setCustomValidity(' شماره تماس خود را وارد کنید !')" oninput="this.setCustomValidity('')">
+            </div>
+
+            <div id="date">
+                <label for="date"> تاریخ ثبت درخواست را وارد کنید :</label>
+                <input required id="date" type="date" oninvalid="this.setCustomValidity('لطفاً تاریخ امروز را مشخص کنید !')" oninput="this.setCustomValidity('')">
+            </div>
+    </div>
+            <div id="submit">
+                <label for="submit"> اطلاعات خود را ارسال کنید :</label><br>
+                <input type="submit" value="ارسال">
+            </div>
+        </form>
+    
+</body>
+</html>

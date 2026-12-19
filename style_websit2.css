@@ -1,0 +1,119 @@
+/* استایل داد به کلی صفحه */
+
+html {
+    line-height: 1.15;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+}
+
+body{
+    font-family: Estedad;
+    background-color:rgb(185, 226, 235);
+    color:rgb(0, 10, 44);
+    line-height: 50px;
+    margin:0;
+    padding:0;
+    overflow-x: hidden;
+    padding-bottom: 150px;
+}
+
+@keyframes body{
+    from{
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body{
+    animation: body 1s ease-out;
+}
+
+@font-face {
+    font-family: Estedad ;
+    src: url(./webfonts/Estedad-Black.woff2);
+}
+
+a{
+    text-decoration: none;
+    color:black;
+    margin-top: 10px;
+}
+
+a:hover{
+    color: rgb(0, 92, 14);
+}
+
+/* استایل دادن به لوگو : */
+
+@keyframes header-img{
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-15px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+#logo img{
+    animation: header-img 3.5s ease-in-out infinite;
+    box-shadow: 0 0 25px rgb(38, 177, 25);
+    width: 200px;
+    height: 200px;
+    display: flex;
+    margin: auto;
+    margin-top: 10%;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+/* استایل دهی به بخش مهم : */
+
+#box1{
+    margin-top: 10%;
+    color: rgb(32, 35, 179);
+    text-align: center;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 0 10px rgb(38, 177, 25);
+}
+
+#box2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: auto;
+    text-align: center;
+    padding: 0;
+    margin-top: 5%;
+    line-height: 20px;
+}
+
+#box2 h3{
+    padding-top: 15%;
+    color: rgb(32, 35, 179);
+}
+
+#box2 >div {
+    border: 5px rgb(38, 177, 25) solid;
+    border-radius: 50px;
+    width: 300px;
+    height: 200px;
+    margin: auto;
+    line-height: none;
+    margin-top: 5%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    outline: 5px rgb(32, 35, 179) solid;
+    outline-offset: 5px;
+}
+
+#box2 >div:hover{
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 10px  rgb(76, 131, 187);
+}

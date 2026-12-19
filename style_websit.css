@@ -1,0 +1,284 @@
+/* استایل داد به کلی صفحه */
+
+html {
+    line-height: 1.15;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+}
+
+body{
+    font-family: Estedad;
+    background-color:rgb(207, 240, 247);
+    color:rgb(0, 10, 44);
+    line-height: 50px;
+    margin:0;
+    padding:0;
+    overflow-x: hidden;
+    padding-bottom: 150px;
+}
+
+@keyframes body{
+    from{
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body{
+    animation: body 1s ease-out;
+}
+
+@font-face {
+    font-family: Estedad ;
+    src: url(./webfonts/Estedad-Black.woff2);
+}
+
+a{
+    color:rgb(253, 253, 255);
+    text-decoration: none;
+}
+
+a:hover{
+    transform: translateY(-5px) scale(1.00);
+}
+
+/* استایل دادن به لوگو و تایتل صفحه */
+
+#header1-logo{
+    display: flex;
+    gap: 200px;
+    margin: auto;
+    align-items: center;
+    margin-top: 100px;
+    margin-right: 100px;
+}
+
+#header1-logo a{
+    background-color:rgb(38, 177, 25);
+    padding-right: 15px;
+    padding-left: 15px;
+    border-radius: 20px;
+    border-radius: 20px;
+    outline: 5px rgb(32, 35, 179) solid;
+    outline-offset: 5px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#header1-logo a:hover{
+    transform: translateY(-3px) scale(1.01);
+    box-shadow:  0 5px 5px  rgb(76, 131, 187);
+    color: rgb(32, 35, 179);
+}
+
+#header1-logo #header-link-me{
+    background-color: rgb(32, 35, 179);
+    border-radius: 20px;
+    border: 5px  rgb(32, 35, 179) solid;
+    outline: 5px rgb(38, 177, 25) solid;
+    outline-offset: 5px;
+}
+
+#header1-logo #header-link-me:hover{
+    box-shadow: 0 5px 5px rgb(68, 191, 162);
+    color: rgb(26, 207, 10);
+}
+
+/* استایل دادن به بخش titel و img header: */
+
+/* استایل ده به بخش img : */
+
+@keyframes header-img{
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-15px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+#header2-titel img{
+    animation: header-img 3.5s ease-in-out infinite;
+    box-shadow: 0 0 25px rgb(32, 35, 179);
+}
+
+#header2-titel img{
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    margin-left: 150px;
+    margin-top: 80px;
+    border: 5px rgb(32, 35, 179) solid;
+    outline: 5px chartreuse solid;
+    outline-offset: 5px;
+    border-radius: 20px;
+}
+
+#header2-titel{
+    margin-top: 80px;
+    margin-bottom: 50px;
+}
+
+/* استایل دهی به بخش titel, header  */
+#header-titel-span{
+    color:  rgb(32, 35, 179);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-right: 10px;
+    margin-left: 17px;
+    border-radius: 20px;
+    padding-left: 10px;
+    padding-right: 20px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 0 10px rgba(38, 177, 25, 0.632);
+}
+
+#header2-titel h5{
+    width: 60%;
+    margin-right: 50px;
+    margin-top: 30px;
+}
+
+#header2-titel h1{
+    margin-right: 50px;
+    margin-top: 8%;
+}
+
+#header2-titel{
+    display: flex;
+}
+
+/* استایل دهی به بخش / تماس با ما / رزرو جا : */
+
+#header-link{
+    display: flex;
+    gap: 100px;
+    margin-right: 5%;
+}
+
+#header-link1{
+    background-color: rgb(32, 35, 179);
+    padding-right: 15px;
+    padding-left: 15px;
+    border-radius: 20px;
+    outline: 5px rgb(38, 177, 25) solid;
+    outline-offset: 5px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#header-link1:hover{
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 5px 5px rgb(68, 191, 162);
+}
+
+#header-link1 a:hover{
+    color: rgb(38, 177, 25);
+}
+
+#header-link2{
+    background-color: rgb(38, 177, 25);
+    padding-right: 15px;
+    padding-left: 15px;
+    border-radius: 20px;
+    outline: 5px  rgb(32, 35, 179) solid;
+    outline-offset: 5px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#header-link2:hover{
+    transform: translateY(-5px) scale(1.03);
+    box-shadow:  0 5px 5px rgb(76, 131, 187);
+}
+
+#header-link2 a:hover{
+    color: rgb(32, 35, 179);
+}
+
+/* استایل دهی به بخش main / titel */
+
+#main-titel{
+    margin: auto;
+    text-align: center;
+    margin-top: 150px;
+    width: 50%;
+    height: 30%;
+    padding: 15px;
+    border-radius: 20px;
+    outline: 5px  rgb(32, 35, 179) solid;
+    border: 5px rgb(38, 177, 25) solid;
+    outline-offset: 5px;
+    background-color: rgb(185, 235, 246);
+
+    transition: transform 0.3s ease, box-shadow 0.3s;
+}
+
+#main-titel:hover{
+    transform: translateY(-5px) scale(1.05) ;
+    box-shadow: 0 8px 10px rgb(25, 174, 177);
+}
+
+#main-titel h5{
+    margin: auto;
+    text-align: center;
+    padding: 15px;
+    letter-spacing: 3px;
+    white-space: 5px;
+}
+
+#main-titel h1{
+    color: rgb(32, 35, 179);
+    margin-top: 30px;
+}
+
+/* استایل دادن به بخش خدمات پزشکی : */
+
+#main-titel2{
+    margin: auto;
+    text-align: center;
+    margin-top: 10%;
+}
+
+#min-car{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+    text-align: center;
+    width: 1000px;
+    margin: auto;
+    gap: 50px;
+    margin-top: 7%;
+}
+
+#min-car > div{
+    background-color: rgb(185, 235, 246);
+    padding: 10px;
+    padding-right: 20px;
+    padding-left: 20px;
+    border-radius: 20px;
+    border: 5px  rgb(32, 35, 179) solid;
+    outline: 5px rgb(38, 177, 25) solid;
+    outline-offset: 5px;
+    border-radius: 10px;
+
+    transition: transform 0.3s ease, box-shadow 0.3s;
+}
+
+#min-car > div:hover{
+    transform: translateY(-5px) scale(1.05) ;
+    box-shadow: 0 8px 10px rgb(76, 131, 187);
+}
+
+#min-car h3{
+    color: rgb(38, 177, 25);
+}
+
+#min-car h5{
+    width: 300px;
+    letter-spacing: 2px;
+}
